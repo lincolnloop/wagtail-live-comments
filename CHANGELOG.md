@@ -7,6 +7,17 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.1.1]
+
+Requires wagtail-block-ids 0.2.1, so the page behaves the same with live comments on as
+with them off.
+
+### Fixed
+
+- Requires [wagtail-block-ids 0.2.1](https://github.com/lincolnloop/wagtail-block-ids/releases/tag/v0.2.1).
+  Blocks that loop over a list in Python (usually in `get_context`) behave the same while
+  live comments mark the page as on the live site.
+
 ## [0.1.0]
 
 ### Added

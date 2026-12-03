@@ -1508,8 +1508,8 @@ wheels = [
 
 [[package]]
 name = "wagtail-block-ids"
-version = "0.2.0"
-source = { git = "https://github.com/lincolnloop/wagtail-block-ids?tag=v0.2.0#9c78df137ff0fd8f69baad972889c127d896c4a2" }
+version = "0.2.1"
+source = { git = "https://github.com/lincolnloop/wagtail-block-ids?tag=v0.2.1#bdb4006b19c905ebb096e1237eb845103ead2066" }
 dependencies = [
     { name = "django" },
     { name = "wagtail" },
@@ -1517,7 +1517,7 @@ dependencies = [
 
 [[package]]
 name = "wagtail-live-comments"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "django" },
@@ -1553,7 +1553,7 @@ requires-dist = [
     { name = "ruff", marker = "extra == 'testing'", specifier = ">=0.15.6" },
     { name = "setuptools", marker = "extra == 'testing'", specifier = ">=82.0.1" },
     { name = "wagtail", specifier = ">=7.3" },
-    { name = "wagtail-block-ids", git = "https://github.com/lincolnloop/wagtail-block-ids?tag=v0.2.0" },
+    { name = "wagtail-block-ids", git = "https://github.com/lincolnloop/wagtail-block-ids?tag=v0.2.1" },
 ]
 provides-extras = ["testing"]
 
