@@ -26,8 +26,8 @@ Neither package is on PyPI yet, so install wagtail-block-ids from its tag alongs
 release wheel:
 
 ```sh
-uv add "wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.0" \
-  "wagtail-live-comments @ https://github.com/lincolnloop/wagtail-live-comments/releases/download/v0.1.0/wagtail_live_comments-0.1.0-py3-none-any.whl"
+uv add "wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.1" \
+  "wagtail-live-comments @ https://github.com/lincolnloop/wagtail-live-comments/releases/download/v0.1.1/wagtail_live_comments-0.1.1-py3-none-any.whl"
 ```
 
 ```python
